@@ -7,8 +7,8 @@ use Firebase\JWT\Key;
 
 class UserService extends BaseService {
     
-    public function __construct() {
-        $dao = new UsersDao();
+    public function __construct($dao = null) {
+        $dao = $dao ?? new UsersDao();
         parent::__construct($dao);
     }
 

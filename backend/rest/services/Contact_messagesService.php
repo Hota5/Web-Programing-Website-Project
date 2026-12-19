@@ -4,8 +4,8 @@ require_once __DIR__ . '/../dao/Contact_messagesDao.php';
 
 class Contact_messagesService extends BaseService {
     
-    public function __construct() {
-        $dao = new Contact_messagesDao();
+    public function __construct($dao = null) {
+        $dao = $dao ?? new Contact_messagesDao();
         parent::__construct($dao);
     }
     
